@@ -71,23 +71,23 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-vector/futuristic-infographics-template-theme_23-2148447379.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/futuristic-infographics-template-theme_23-2148447379.jpg?_wi=1",
           imageAlt: "ai technology dashboard",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-network-communications-background-with-low-poly-plexus-design_1048-15687.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-network-communications-background-with-low-poly-plexus-design_1048-15687.jpg?_wi=1",
           imageAlt: "neural network abstract",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-data-center-admin-doing-checkup-using-machine-learning-prolong-hardware-life-span_482257-136276.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-data-center-admin-doing-checkup-using-machine-learning-prolong-hardware-life-span_482257-136276.jpg?_wi=1",
           imageAlt: "data processing ai",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/technologic-blue-background_1017-3220.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technologic-blue-background_1017-3220.jpg?_wi=1",
           imageAlt: "ai cloud computing",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-geometric-background-shapes-texture_1194-305456.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-geometric-background-shapes-texture_1194-305456.jpg?_wi=1",
           imageAlt: "ai evolution fractal",
         },
         {
@@ -312,7 +312,7 @@ export default function LandingPage() {
           tag: "Tech",
           avatarSrc: "http://img.b2bpic.net/free-photo/successful-senior-businessman-standing-window_1262-3120.jpg",
           avatarAlt: "professional headshot portrait",
-          imageSrc: "http://img.b2bpic.net/free-vector/futuristic-infographics-template-theme_23-2148447379.jpg",
+          imageSrc: "http://img.b2bpic.net/free-vector/futuristic-infographics-template-theme_23-2148447379.jpg?_wi=2",
           imageAlt: "professional headshot portrait",
         },
         {
@@ -324,7 +324,7 @@ export default function LandingPage() {
           tag: "SaaS",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-employee-happy-be-back-work_23-2148727616.jpg",
           avatarAlt: "young tech founder",
-          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-network-communications-background-with-low-poly-plexus-design_1048-15687.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/3d-render-network-communications-background-with-low-poly-plexus-design_1048-15687.jpg?_wi=2",
           imageAlt: "professional headshot portrait",
         },
         {
@@ -336,7 +336,7 @@ export default function LandingPage() {
           tag: "Data",
           avatarSrc: "http://img.b2bpic.net/free-photo/confident-beautiful-young-business-woman-standing-with-arms-folded-posing-co-working-coffee-shop-interior-looking-camera_74855-9743.jpg",
           avatarAlt: "female entrepreneur portrait",
-          imageSrc: "http://img.b2bpic.net/free-photo/close-up-data-center-admin-doing-checkup-using-machine-learning-prolong-hardware-life-span_482257-136276.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/close-up-data-center-admin-doing-checkup-using-machine-learning-prolong-hardware-life-span_482257-136276.jpg?_wi=2",
           imageAlt: "professional headshot portrait",
         },
         {
@@ -348,7 +348,7 @@ export default function LandingPage() {
           tag: "AI",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-confident-young-woman-smiling_23-2148452672.jpg",
           avatarAlt: "creative director portrait",
-          imageSrc: "http://img.b2bpic.net/free-photo/technologic-blue-background_1017-3220.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/technologic-blue-background_1017-3220.jpg?_wi=2",
           imageAlt: "professional headshot portrait",
         },
         {
@@ -360,7 +360,7 @@ export default function LandingPage() {
           tag: "Cloud",
           avatarSrc: "http://img.b2bpic.net/free-photo/businessman-guy-suit-male-use-mobile-phone_1157-41595.jpg",
           avatarAlt: "software architect portrait",
-          imageSrc: "http://img.b2bpic.net/free-photo/abstract-geometric-background-shapes-texture_1194-305456.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/abstract-geometric-background-shapes-texture_1194-305456.jpg?_wi=2",
           imageAlt: "professional headshot portrait",
         },
       ]}
