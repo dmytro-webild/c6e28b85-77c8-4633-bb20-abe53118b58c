@@ -8,6 +8,7 @@ import Tag from "@/tag/Tag";
 import { getVisualEditScript } from "@/utils/visual-edit-script";
 import { Open_Sans } from "next/font/google";
 import { DM_Sans } from "next/font/google";
+import { Nunito_Sans } from "next/font/google";
 
 
 
@@ -17,8 +18,9 @@ export const metadata: Metadata = {
 };
 
 
-const dmSans = DM_Sans({
-  variable: "--font-dm-sans",
+
+const nunitoSans = Nunito_Sans({
+  variable: "--font-nunito-sans",
   subsets: ["latin"],
 });
 
@@ -30,7 +32,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <ServiceWrapper>
-        <body className={`${dmSans.variable} antialiased`}>
+        <body className={`${nunitoSans.variable} antialiased`}>
           <Tag />
           {children}
           <script
